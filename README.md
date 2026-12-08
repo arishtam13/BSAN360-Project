@@ -1,4 +1,4 @@
-# BSAN 360 Final Project – Ad Click Prediction
+# Ad Click Prediction
 
 ## Overview
 This project analyzes user behavior and demographic factors to identify
